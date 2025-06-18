@@ -27,3 +27,36 @@ When combining all Indigenous groups, women reported higher consultation rates (
 
 ## 3 Mental Healthcare
 ### 3.1 Extent Mental Healthcare Needs Were Met by Indigenous Group
+Among the three Indigenous groups, **Métis had the highest percentage** of **partially met** mental healthcare needs (34.6%), while their **fully met** rate was the **lowest **(16.7%), slightly below Inuit (16.8%). 
+For Inuit, the proportions across “Not Sought,” “Partially Met,” and “Unmet” were all similar (27–28%), with “Fully Met” notably lower at 16.8%. This relatively even distribution suggests that Inuit individuals may have mixed experiences when trying to get mental healthcare, and there isn’t one clear outcome like there is for other groups.
+In contrast, First Nations showed a larger share of unmet needs compared to fully met needs, suggesting access issues as well.
+
+### 3.2 Extent Mental Healthcare Needs Were Met by Gender
+For **women**, a **higher proportion** reported their mental healthcare needs were **partially met**. About 17% reported their needs were fully met, which is slightly higher than men.
+In contrast, **men** showed a more even distribution across all four categories—fully met, partially met, unmet, and not sough. This suggests that male respondents had more uniform outcomes and possibly fewer extreme experiences, while female respondents were more polarized.
+
+### 3.3 Average Mental Health Status (%) by Indigenous Group
+Across all three Indigenous groups—First Nations, Métis, and Inuit—the reported mental health status follows a consistent distribution: approximately 1:1:1.5 ratio of Fair/Poor, Good, and Excellent/Very Good. This uniform pattern suggests that overall perceived mental health levels are similar across groups, with a slight lean toward more positive self-assessments.
+
+### 3.4 Mental Health Status by Gender within Indigenous Groups
+Across all Indigenous groups, **men** were more likely than women to report "Excellent or Very Good" mental health, especially among **Inuit**, where the proportion of men reporting excellent mental health was twice as high as those reporting fair/poor. In contrast, **women** showed a **more balanced distribution**, with less than 10% difference between the highest and lowest categories across groups.
+
+### 3.5 Need for Mental Healthcare by Gender within Indigenous Groups
+A similar pattern was observed in perceived need for mental health care. **Men** reported a significantly lower need, with the **Inuit** male group showing the most extreme gap—73.4% reported no need, while only 26.6% said they needed mental health care. Among **women**, responses were more evenly split, though Inuit women still had the widest gap: 57.2% said "No", compared to 42.8% "Yes".
+This suggests that men, particularly Inuit men, may underreport mental health needs or be less likely to recognize or acknowledge them.
+
+### 3.6 Mental Healthcare Needs Met by Gender within Indigenous Groups
+**Inuit women** reported the **highest rate of unmet mental healthcare needs (31.5%)**, combined with a relatively low fully met rate (17.9%), suggesting significant gaps in effective service delivery. **Métis women** had the highest proportion of **partially met needs (38.1%)**, while their unmet and fully met rates were both around 17%, indicating services may exist but often fall short.
+Among men, **First Nations** had the **lowest unmet rate (21.7%)**, but also the **highest percentage of individuals who did not seek care (31.2%)**, possibly reflecting reluctance or barriers to seeking mental health support.
+
+## 4 Discrimination
+A pie chart summarizing average responses shows that 21.2% of Indigenous individuals reported experiencing discrimination from healthcare professionals, while 78.8% did not. 
+This indicates that over one in five individuals still face barriers related to cultural safety and fairness within the healthcare system.
+
+Across all three Indigenous groups, **women** consistently reported **higher rates of discrimination** from healthcare professionals compared to men:
+* Among First Nations, 29.8% of women reported discrimination, nearly double the rate of men (16.0%).
+* For Inuit (Inuk), the difference is also notable: 25.6% (women) vs. 19.8% (men).
+* Métis women reported discrimination at 23.3%, while only 12.0% of Métis men did.
+This pattern suggests that women may be more likely to experience discrimination in healthcare settings.
+
+## 5 Wait Time
