@@ -59,4 +59,27 @@ Across all three Indigenous groups, **women** consistently reported **higher rat
 * Métis women reported discrimination at 23.3%, while only 12.0% of Métis men did.
 This pattern suggests that women may be more likely to experience discrimination in healthcare settings.
 
-## 5 Wait Time
+## 5 Wait Time Satisfaction
+### 5.1 Wait Time Satisfaction by Indigenous Group
+Across all three Indigenous groups, **"Satisfied" was the most reported response** for wait time satisfaction, regardless of gender. 
+* Among all groups, **Inuit individuals—both men and women—showed especially high satisfaction rates**.
+* In each case, the proportion of respondents who were **Satisfied was more than twice** that of those who were **Neutral** or **Dissatisfied**.
+This suggests that **most Indigenous respondents were relatively content with the wait time** to consult healthcare providers, though group-specific and gender-specific nuances still exist.
+
+### 5.2 Wait Time Satisfaction by gender
+* **Men** reported higher satisfaction with wait times (**58.8%**) than women (**49.2%**).
+* **Women** showed a more balanced distribution of opinions, with **Neutral (25.5%)** and **Dissatisfied (25.4%)** responses being nearly equal.
+* **Men** were less likely to report Neutral (**18.1%**) or Dissatisfied (**23.0%**) experiences.
+
+## 6 Wait Time
+### 6.1 Wait Time by Gender
+* Women were less likely to receive care on the same day or next day (26.8%) compared to men (33.6%).
+* A higher proportion of women waited 2 days to less than 2 weeks (44.6%) and 2 weeks or more (28.6%) than men (40.1% and 26.4% respectively).
+These results align with earlier wait satisfaction findings, where women also reported lower satisfaction.
+
+### 6.2 Wait Time by Indigenous Group
+Across most Indigenous groups, the most common wait time was **2 days to less than 2 weeks**.
+* This category was especially high for **Métis**, with 48.3% of men and 46.6% of women falling into this group.
+* **Inuit men** were the only group where the majority (43.1%) received care on the **same day or next day**, indicating relatively quicker access.
+* Among **First Nations**, women experienced longer delays than men—46.8% of women waited 2 days to 2 weeks, compared to 38.6% of men. This was the **largest gender gap** observed across all groups.
+
