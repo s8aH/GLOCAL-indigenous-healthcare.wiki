@@ -73,8 +73,8 @@ This suggests that **most Indigenous respondents were relatively content with th
 
 ## 6 Wait Time
 ### 6.1 Wait Time by Gender
-* Women were less likely to receive care on the same day or next day (26.8%) compared to men (33.6%).
-* A higher proportion of women waited 2 days to less than 2 weeks (44.6%) and 2 weeks or more (28.6%) than men (40.1% and 26.4% respectively).
+* **Women **were less likely to receive care on the **same day or next day** (26.8%) compared to men (33.6%).
+* A higher proportion of **women **waited **2 days to less than 2 weeks** (44.6%) and **2 weeks or more** (28.6%) than men (40.1% and 26.4% respectively).
 These results align with earlier wait satisfaction findings, where women also reported lower satisfaction.
 
 ### 6.2 Wait Time by Indigenous Group
@@ -82,4 +82,37 @@ Across most Indigenous groups, the most common wait time was **2 days to less th
 * This category was especially high for **Métis**, with 48.3% of men and 46.6% of women falling into this group.
 * **Inuit men** were the only group where the majority (43.1%) received care on the **same day or next day**, indicating relatively quicker access.
 * Among **First Nations**, women experienced longer delays than men—46.8% of women waited 2 days to 2 weeks, compared to 38.6% of men. This was the **largest gender gap** observed across all groups.
+
+## 7 Reason indigenous support is important
+### 7.1 Reasons for Supporting Indigenous-Specific Healthcare Services
+Across all Indigenous groups and genders, “feel respected” was the most cited reason, with most values exceeding 60%, highlighting the importance of respectful and culturally sensitive care. Even the lowest value—Métis men at 57.7%—remained significantly high. Other commonly selected reasons include “more likely to seek care”, “safer to discuss health concerns”, and “better quality of care”, generally ranging from 40% to 50%. Meanwhile, “prefer not to say” and “other” remained low across all groups, averaging around 10%.
+
+### 7.2 Importance of Indigenous-Specific Healthcare Services
+A large majority across all Indigenous groups and genders rated such services as important, with percentages ranging from approximately 70% to nearly 90%. The highest level of importance was observed among First Nations women (89.5%). In general, women reported higher importance than men, though Métis responses were nearly identical (men 69.9%, women 69.6%). 
+In contrast, the percentage of those who considered such services “not important” remained consistently low, rarely exceeding 30% in any group.
+
+## 8 Travelled outside community to access health care services
+### 8.1 Access to Prescription Medication
+Across all Indigenous groups, a majority of individuals reported receiving prescription medication when needed.
+* For both **First Nations and Métis**, over 80% of women and more than 70% of men received medication.
+* In contrast, **Inuit men** showed a unique pattern: only 49.9% received prescriptions, while 50.1% reported not receiving them—making them the only group where the “No” response outweighed the “Yes.”
+* For **Inuit women**, access was somewhat better, with 71.9% reporting receiving prescriptions.
+Overall, Inuit individuals had noticeably lower access compared to other groups, with only 61.9% receiving the medication they needed.
+
+### 8.2 Cost-Related Nonadherence
+Across all Indigenous groups and genders, the most common response was “None”, indicating that a majority of individuals did not face cost-related barriers to medication adherence.
+* The “**None**” category accounted for 70% to 82% of responses across all groups.
+* The second most common issue was “**Delayed filling or collecting prescriptions**”, ranging from 11% to 18%, suggesting that some individuals postponed accessing medication due to cost.
+* Other forms of nonadherence, such as **“Did not fill or collect,” “Reduced dosage,” “Skipped doses,” and “Other”**, were less frequently reported, each staying around or below 10%.
+
+### 8.3 Barriers to Filling Prescriptions
+Across all Indigenous groups and genders, “**None**” was the most common response, indicating that most individuals did not experience barriers when attempting to fill prescriptions.
+* The “None” category ranged from 62% to 78% for most groups, with **First Nations male**s reporting the highest at 81.3%.
+* The second most common responses were “**Other**” and “**Not available**”, generally ranging from 11% to 16%. Notably, First Nations males had a lower “Not available” rate of 6.4%.
+* Barriers such as “**30-day limit**” and “**No new prescription**” were less frequent, all under 12% across the board.
+
+### 8.4 Prescription Use in the Past 12 Months
+Across all Indigenous groups, a higher percentage of **women **reported receiving a prescription in the past 12 months compared to men.
+**79.8%** of women received a prescription, compared to only **65.7%** of men.
+This gender gap suggests possible differences in healthcare utilization, access, or health needs between men and women.
 
