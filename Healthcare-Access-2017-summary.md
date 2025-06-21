@@ -9,8 +9,8 @@
 
 ### 1.2 Average Regular Medical Doctor Access by Gender For First Nations (North American Indian)
 
-* 
-  
+* Females (78.4%) reported a higher proportion of having a regular medical doctor compared to males (69.1), suggesting a difference in health-seeking behavior between genders.
+* A higher proportion of males (33.6%) than females (22.9%) report not having a regular medical doctor. However, females reported slightly higher percentage than males 
 
   
   
