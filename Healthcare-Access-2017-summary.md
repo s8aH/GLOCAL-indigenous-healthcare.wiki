@@ -1,9 +1,9 @@
 
 
-## 1. Regular Medical Doctor Status by Gender  
-### 1.1 Regular Medical Doctor Access
+## 1. Regular Medical Doctor Status 
+### 1.1 Regular Medical Doctor Access by Gender
 
-Female reported to have a higher 
+Females (76.1%) reported a higher proportion of having a regular medical doctor compared to males (66.3%). This reflects a difference in health-seeking behavior between genders.
 
 
   
