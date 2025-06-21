@@ -1,9 +1,23 @@
-<details>
-  <summary>Healthcare Access 2017 Analysis</summary>
+# Healthcare Access 2017 Analysis
 
-  - [1. Regular Medical Doctor Status by Gender](Regular-Medical-Doctor-Status-by-Gender)
-  - [2. Contact by Health Professional in the Last 12 Months](Contact-by-Health-Professional-in-the-Last-12-Months)
-  - [3. Dental Care Past 3 years](Dental-Care-Past-3-years)
-  - [4. Healthcare_required_not_received Past 12 months](Healthcare-required-not-received-Past-12-months)
+Below are the main sections from our analysis. Click each to expand and view more details.
+
+<details>
+  <summary>1. Regular Medical Doctor Status by Gender</summary>
+  
+</details>
+
+<details>
+  <summary>2. Contact by Health Professional in the Last 12 Months</summary>
 
 </details>
+
+<details>
+  <summary>3. Dental Care Past 3 years</summary>
+  
+</details>
+
+<details>
+  <summary>4. Healthcare_required_not_received Past 12 months</summary>
+  
+  
