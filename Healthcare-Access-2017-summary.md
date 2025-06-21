@@ -1,4 +1,7 @@
-# 1. Regular Medical Doctor Status by Gender</summary>
+
+***
+# 1. Regular Medical Doctor Status by Gender ___. 
+
   
 # 2. Contact by Health Professional in the Last 12 Months</summary>
 
