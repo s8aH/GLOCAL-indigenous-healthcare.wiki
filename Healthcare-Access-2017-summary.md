@@ -40,5 +40,5 @@
 ### 1.6 Average Regular Medical Doctor Status within Indigenous groups
 
 * Females consistently report higher access to regular medical doctors than males across all Indigenous groups, with female rates ranging from 53.2% (Inuit) to 84.9% (non-registered or treaty Indians), and male rates from 37.6% to 77.1% for the same groups.
-*Inuit report the lowest access overall, and non-registered or treaty Indians report the highest.
+* Inuit report the lowest access overall, and non-registered or treaty Indians report the highest.
 * The gender gap is consistent but varies in size, from 15.6% among Inuit to 7.8% among non-registered or treaty Indians. These differences highlight the need for targeted, culturally appropriate strategies to address both gender and group-level disparities in healthcare access.
