@@ -3,8 +3,8 @@
 ## 1. Regular Medical Doctor Status 
 ### 1.1 Regular Medical Doctor Access by Gender
 
-* Females (76.1%) reported a higher proportion of having a regular medical doctor compared to males (66.3%), suggesting a difference in health-seeking behaviour between genders.
-* A higher proportion of males (39.6%) than females (31.2%) report not having a regular medical doctor, and for every reported reason, males have a higher percentage than females—with “doctors always changing or no permanent doctor being available” as the leading stated barrier for men (29.1%), suggesting instability in the supply of available doctors.
+* A higher proportion of females (76.1%) reported having a regular medical doctor compared to males (66.3%), indicating gender differences in healthcare utilization.
+* More males (39.6%) than females (31.2%) reported not having a regular doctor; the leading barrier for males (29.1%) was “doctors always changing or no permanent doctor available,” suggesting instability in provider availability.
 * Beyond the leading barrier, other commonly cited reasons further suggest ongoing challenges such as provider shortages, reluctance to seek care, and reliance on alternative care sources. 
 
 ### 1.2 Average Regular Medical Doctor Status by Gender For First Nations (North American Indian)
@@ -27,15 +27,18 @@
 ### 1.4 Average Regular Medical Doctor Status by Gender For Métis
 
 * Females (82.0%) reported a higher proportion of having a regular medical doctor compared to males (69.9%), suggesting a difference in Health-seeking behaviour between genders.
-* A greater proportion of males (30.9%) reported not having a regular medical doctor compared to females (22.0%), a rate that is approximately twice as high.
+* A greater proportion of males (30.9%) reported not having a regular medical doctor compared to females (22.0%).
 * Based on the reported reasons,(12.2%) of males indicated they did not try to contact a regular medical doctor — a rate nearly three times higher than that of females (4.4%). This suggests that males are more likely to attribute their lack of access to individual-level barriers rather than systemic factors
 * Notably, 0% of males reported 'doctors are always changing and no permanent doctors available' as the reason for not having a regular doctor, which suggests males are less likely to experience or be aware of systemic barriers.
 
 ### 1.5 Average Regular Medical Doctor Status by Gender For Inuit 
 
 * Females (53.2%) reported a higher proportion of having a regular medical doctor compared to males (37.6%), suggesting a difference in Health-seeking behaviour between genders.
-* A greater proportion of males (30.9%) reported not having a regular medical doctor compared to females (22.0%), a rate that is approximately twice as high.
-* Based on the reported reasons,(12.2%) of males indicated they did not try to contact a regular medical doctor — a rate nearly three times higher than that of females (4.4%). This suggests that males are more likely to attribute their lack of access to individual-level barriers rather than systemic factors
-* Notably, 0% of males reported 'doctors are always changing and no permanent doctors available' as the reason for not having a regular doctor, which suggests males are less likely to experience or be aware of systemic barriers.
+* A greater proportion of males (74.1%) reported not having a regular medical doctor compared to females (63.8%).
+* Nearly half (45.5%) of males reported that 'doctors were always changing and no permanent doctors were available' as the leading reason for not having a regular medical doctor. This suggests that instability is the main barrier to healthcare access for males.
 
-### 1.6 Average. Regular Medical Doctor Status 
+### 1.6 Average Regular Medical Doctor Status within Indigenous groups
+
+* Females consistently report higher access to regular medical doctors than males across all Indigenous groups, with female rates ranging from 53.2% (Inuit) to 84.9% (non-registered or treaty Indians), and male rates from 37.6% to 77.1% for the same groups.
+*Inuit report the lowest access overall, and non-registered or treaty Indians report the highest.
+* The gender gap is consistent but varies in size, from 15.6% among Inuit to 7.8% among non-registered or treaty Indians. These differences highlight the need for targeted, culturally appropriate strategies to address both gender and group-level disparities in healthcare access.
