@@ -46,3 +46,10 @@ By Indigenous Group:
 * Inuit report the lowest access among both females (53.2%) and males (37.6%), while non-registered or treaty Indians report the highest (84.9% females, 77.1% males).
 * Inuit also report the highest rates of lacking a regular medical doctor: 74.1% for males and 63.8% for females. Métis males report the lowest rate at 30.9%, and non-registered or treaty Indian females the lowest at 15.7%
 * These variations underscore the need for tailored, culturally appropriate interventions targeting specific groups, particularly the Inuit population.
+
+### 1.6 Average contact with health professional in the past 12 months by gender
+* Females are more likely to contact health professionals than males across both primary and non-primary levels of care.
+* Males are more likely to report no contact with any health professional in the past 12 months (34.3%), significantly higher than females (20.9%), highlighting a notable gender gap in healthcare utilization that may warrant focused intervention.
+
+### 1.7 Average received dental care in the past 3 years by gender 
+* Female (84.8%) reports slightly higher rates of receiving dental care within the past three years, while more males (22.6%) report not receiving any dental care during the period. This suggests more health promotion may need to target males, with a focus on preventive measures.
