@@ -4,16 +4,16 @@
 ### 1.1 Regular Medical Doctor Access by Gender
 
 * A higher proportion of females (76.1%) reported having a regular medical doctor compared to males (66.3%).
-* More males (39.6%) than females (31.2%) reported not having a regular doctor; the leading barrier for males (29.1%) was “doctors always changing or no permanent doctor available,” suggesting instability in provider availability.
+* More males (39.6%) than females (30.1%) reported not having a regular doctor; the leading barrier for males (29.1%) was “doctors always changing or no permanent doctor available,” suggesting instability in provider availability.
 
 ### 1.2 Average Regular Medical Doctor Status by Gender For First Nations (North American Indian)
 
-* Females (78.4%) reported a higher proportion of having a regular medical doctor compared to males (69.1%).
+* A higher proportion of females (78.4%) reported having a regular medical doctor compared to males (69.1%).
 * A higher proportion of males (33.6%) than females (22.9%) report not having a regular medical doctor. However, females (17.7%) reported a slightly higher percentage than males (16.9%) on the leading barrier, “no permanent doctor available and always changing doctor”. This suggests this specific challenge affects both genders at a similar rate, with women slightly more affected. 
 
 ### 1.3 Average Regular Medical Doctor Status by Gender For First Nations (North American Indian), Registered or Treaty Indian
 
-* Females (77.8%) reported a higher proportion of having a regular medical doctor compared to males (67.9%). 
+* A higher proportion of Females (77.8%) reported having a regular medical doctor compared to males (67.9%). 
 * A higher proportion of males (35.5%) than females (25.7%) report not having a regular medical doctor. However, females (20.7%) reported a slightly higher percentage than males (18.6%) on the leading barrier, “no permanent doctor available and always changing doctor”.
 
 ### 1.4 Average Regular Medical Doctor Status by Gender For First Nations (North American Indian), not a Registered or Treaty Indian
@@ -59,4 +59,4 @@ By Indigenous Group:
 ## 4. Healthcare_required_not_received Past 12 months
 ### 4.1 Average healthcare required not received in the past 12 months 
 * More males report either receiving healthcare or not needing it in the past 12 months (85.9%), suggesting that healthcare needs among males may be under-recognized or underreported.
-* More females report needing healthcare but not receiving it (18.3%), indicating that despite higher healthcare engagement, women may face greater barriers to accessing needed care.
+* More females report needing healthcare but not receiving it (18.3%), indicating that despite more active healthcare engagement, women may face greater barriers to accessing needed care.
